@@ -45,6 +45,8 @@ The PCB design KiCad is provided [here](https://github.com/GuitarML/Funbox/blob/
 ![app](https://github.com/GuitarML/Funbox/blob/main/hardware/images/funbox_v3_render.jpg)<br>
 Component values are printed on the board for easy assembly! (OSHPark render shown here)
 
+To compare the left and right channels, open the [v3 board layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FGuitarML%2FFunBox%2Fblob%2Fmain%2Fhardware%2Ffunbox_v3_midi_exp%2Ffunbox_v3.kicad_pcb&view=pcb) and [audio buffer schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FGuitarML%2FFunBox%2Fblob%2Fmain%2Fhardware%2Ffunbox_v3_midi_exp%2FAudioBuffers.kicad_sch&view=schematic) side by side in your browser.
+
 
 ## Software
 
